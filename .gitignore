@@ -1,0 +1,32 @@
+# ---- Unreal Engine: stuff Unreal rebuilds by itself (never commit) ----
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# ---- IDE / code editor files ----
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcworkspace
+*.xcodeproj
+
+# ---- Compiled code ----
+*.pdb
+*.dll
+*.exe
+*.so
+*.dylib
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
