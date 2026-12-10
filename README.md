@@ -12,6 +12,7 @@ No pressure, no "real game" yet. Just a sandbox to try ideas, drop in models, an
 |---|---|
 | `README.md` | This page. Start here. |
 | `docs/tripo-to-unreal.md` | Step-by-step: get a Tripo model into your level. |
+| `docs/tripo-character-as-player.md` | Make a rigged Tripo character the player you control (UE 5.8). |
 | `SourceModels/Tripo/` | Where you keep the original files you download from Tripo. |
 | `.gitignore` | Tells Git to skip the huge temporary folders Unreal makes. |
 | `.gitattributes` | Tells Git to store big files (models, textures, levels) with **Git LFS**. |
